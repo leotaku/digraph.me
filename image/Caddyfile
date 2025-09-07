@@ -2,12 +2,8 @@
 	auto_https disable_redirects
 }
 
+http://raw.digraph.me, http://digraph.me,
 raw.digraph.me, digraph.me {
-	root * /var/web
-	file_server browse
-}
-
-http://raw.digraph.me, http://digraph.me {
 	root * /var/web
 	file_server browse
 }
