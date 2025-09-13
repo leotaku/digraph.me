@@ -27,6 +27,11 @@ build {
     destination = "/etc/caddy/Caddyfile"
   }
 
+  provisioner "file" {
+    source      = "fpm-overrides.conf"
+    destination = "/etc/php/8.2/fpm/pool.d/xxx-overrides.conf"
+  }
+
   provisioner "shell" {
     inline = ["mkdir -p /var/web"]
   }

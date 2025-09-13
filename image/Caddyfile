@@ -4,7 +4,9 @@
 
 http://raw.digraph.me, http://digraph.me,
 raw.digraph.me, digraph.me {
+	rewrite / /index.html
 	root * /var/web
 	file_server browse
+	php_fastcgi * unix//run/php/php8.2-fpm.sock
 	encode zstd gzip
 }
