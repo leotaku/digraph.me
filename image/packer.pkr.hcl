@@ -7,16 +7,16 @@ packer {
   }
 }
 
-source "hcloud" "debian" {
+source "hcloud" "almalinux" {
   location        = "hel1"
   server_type     = "cax11"
-  image           = "debian-12"
+  image           = "alma-10"
   ssh_username    = "root"
-  snapshot_labels = { is_custom : true }
+  snapshot_labels = { name : "webserver" }
 }
 
 build {
-  sources = ["source.hcloud.debian"]
+  sources = ["source.hcloud.almalinux"]
 
   provisioner "shell" {
     script = "setup.sh"
@@ -29,7 +29,7 @@ build {
 
   provisioner "file" {
     source      = "fpm-overrides.conf"
-    destination = "/etc/php/8.2/fpm/pool.d/xxx-overrides.conf"
+    destination = "/etc/php-fpm.d/xxx-overrides.conf"
   }
 
   provisioner "shell" {

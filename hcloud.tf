@@ -6,7 +6,7 @@ resource "hcloud_ssh_key" "default" {
 }
 
 data "hcloud_image" "webserver" {
-  with_selector     = "is_custom==true"
+  with_selector     = "name==webserver"
   with_architecture = "arm"
   most_recent       = true
 }
