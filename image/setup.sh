@@ -5,11 +5,11 @@ set -e
 sudo -E dnf -y upgrade
 sudo -E dnf -y install dnf-automatic dnf-plugins-core
 
-# Install caddy
+# Install Caddy
 sudo -E dnf -y copr enable @caddy/caddy
 sudo -E dnf -y install caddy
 
-# Install php
+# Install PHP
 sudo -E dnf -y install php-fpm php-dom
 
 # Create files
