@@ -32,10 +32,6 @@ build {
     destination = "/etc/php-fpm.d/xxx-overrides.conf"
   }
 
-  provisioner "shell" {
-    inline = ["mkdir -p /var/web"]
-  }
-
   provisioner "file" {
     source      = "static/"
     destination = "/var/web/"
