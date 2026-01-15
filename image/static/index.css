@@ -13,8 +13,6 @@ section {
   margin-bottom: 16px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-  }
+:root {
+  color-scheme: light dark;
 }
