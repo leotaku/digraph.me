@@ -3,6 +3,7 @@ footer {
   flex-direction: row;
   justify-content: space-between;
   text-align: center;
+  padding-bottom: 0.5rem;
 }
 ul {
   margin-top: 8px;
