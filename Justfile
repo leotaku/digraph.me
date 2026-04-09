@@ -1,7 +1,7 @@
 ssh := "ssh -i secrets/id_rsa -o PasswordAuthentication=no -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no"
 
 apply:
-    terraform apply
+    tofu apply
 
 ssh *args:
     {{ssh}} root@raw.digraph.me {{args}}
