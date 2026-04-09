@@ -2,5 +2,5 @@
 
 pkgs.stdenvNoCC.mkDerivation {
   name = "terraform-shell";
-  buildInputs = with pkgs; [ terraform packer ];
+  buildInputs = with pkgs; [ terraform ];
 }

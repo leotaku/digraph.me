@@ -16,6 +16,6 @@ sudo -E dnf -y install php-fpm php-dom
 mkdir -p /var/web
 
 # Enable services
-systemctl enable dnf-automatic.timer
-systemctl enable caddy
-systemctl enable php-fpm
+systemctl enable dnf-automatic.timer --now
+systemctl enable caddy --now
+systemctl enable php-fpm --now

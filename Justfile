@@ -1,9 +1,5 @@
 ssh := "ssh -i secrets/id_rsa -o PasswordAuthentication=no -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no"
 
-build:
-    cd image && \
-    packer build .
-
 apply:
     terraform apply
 
