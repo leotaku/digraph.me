@@ -63,6 +63,10 @@ data "cloudinit_config" "webserver" {
           content = file("image/Caddyfile")
           path    = "/etc/caddy/Caddyfile"
         },
+        {
+          content = file("image/automatic.conf")
+          path    = "/etc/dnf/automatic.conf"
+        }
       ]
     })
   }
