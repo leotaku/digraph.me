@@ -63,10 +63,6 @@ data "cloudinit_config" "webserver" {
           content = file("image/Caddyfile")
           path    = "/etc/caddy/Caddyfile"
         },
-        {
-          content = file("image/fpm-overrides.conf")
-          path    = "/etc/php-fpm.d/xxx-overrides.conf"
-        }
       ]
     })
   }

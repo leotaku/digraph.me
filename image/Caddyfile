@@ -6,7 +6,6 @@ http://raw.digraph.me, http://digraph.me,
 raw.digraph.me, digraph.me {
 	rewrite / /index.html
 	root * /var/web
-	php_fastcgi * unix//run/php-fpm/www.sock
 	file_server browse
 	encode zstd gzip
 }
